@@ -1,0 +1,30 @@
+class and object:
+
+A class is a blueprint of objects. 
+we can create many objects from a class.
+
+Python Class
+We use the **class** keyword to create a class in Python. For example,
+
+variables inside the class with default values "" and 0 respectively.
+Note: The variables inside a class are called **attributes**.
+
+1.idly mould is a class. idly is an object.
+2.Bank Account Holder is a class. 
+**Attributes** are First Name, Last Name, Date of Birth, Profession, Address etc. 
+**Methods** can be "Change of address", "Change of Profession", " Change of last name" etc. "Change of last name" is generally applicable to women when they change their last name after marriage
+3.Dog is a class.
+ Attributes are Breed, Number of legs, Size, Age, Color etc.
+ Methods can be Eat, Sleep, Sit, Bark, Run etc.
+
+
+Python Objects:
+
+An object is called an instance of a class. For example, suppose Bike is a class then we can create objects like bike1, bike2, etc from the class.
+Here's the syntax to create an object.
+
+objectName = ClassName()
+
+
+
+In python, we can create a class using the keyword **class**. Method of class can be defined by keyword **def**. It is similar to a normal function but it is defined within a class and is a function of class. The first parameter in the definition of a method is always **self** and method is called without the parameter self.
