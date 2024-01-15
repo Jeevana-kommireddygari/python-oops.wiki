@@ -17,13 +17,55 @@ Note: The variables inside a class are called **attributes**.
  Attributes are Breed, Number of legs, Size, Age, Color etc.
  Methods can be Eat, Sleep, Sit, Bark, Run etc.
 
+Syntax:
+
+class classname:
+
+    '''documentation string'''
+    class_suite
+
+Documentation string: represent a description of the class. It is optional.
+class_suite: class suite contains component statements, variables, methods, functions, attributes.
+
 
 ### Python Objects:
 
 An object is called an instance of a class. For example, suppose Bike is a class then we can create objects like bike1, bike2, etc from the class.
 Here's the syntax to create an object.
 
-objectName = ClassName()
+Object
+The physical existence of a class is nothing but an object. In other words, the object is an entity that has a state and behavior.
+
+Therefore, an object (instance) is an instantiation of a class. So, when class is defined, only the description for the object is defined. Therefore, no memory or storage is allocated.
+
+Syntax:
+
+reference_variable = classname()
+The example for object of parrot class can be:
+
+obj = Parrot()
+Here, obj is an object of class Parrot.
+
+Suppose we have details of parrots. Now, we are going to show how to build the class and objects of parrots.
+
+p = Person()
+print(p)
+
+objectName = ClassName() 
+
+Creating Class and Object in Python
+
+class Student:
+    """This is student class with data"""    
+    def learn(self):    # A sample method
+        print("Welcome to Dr. Milaan Parmar's class on Python Programming")
+
+stud = Student()        # creating object
+stud.learn()            # Calling method
+
+# Output: Welcome to Dr. Milaan Parmar's class on Python Programming
+
+   
 
 
 
